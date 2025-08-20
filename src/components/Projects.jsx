@@ -1,29 +1,29 @@
 import React from "react";
-import emcomerce from "../assets/ecommerce-templates.png";
+import Dormitory from "../assets/dorm.png";
 import portfolio from "../assets/portfolio-img.png";
-import admindashboard from "../assets/admin-dashboard.png"
+import Weather from "../assets/weather.png"
 
 const projects = [
   {
     id: 1,
     name: "Dormitory Management System",
     technologies: "Next",
-    image: emcomerce,
-    github: "https://github.com/YouafKhan1",
+    image: Dormitory,
+    github: "https://github.com/krtt1/next-vanacourt-admin",
   },
   {
     id: 2,
     name: "Portfolio Website",
     technologies: "React",
     image: portfolio,
-    github: "https://github.com/YouafKhan1",
+    github: "https://github.com/krtt1/My-Portfolio",
   },
   {
     id: 3,
     name: "Weather App",
     technologies: "React",
-    image: admindashboard,
-    github: "https://github.com/YouafKhan1",
+    image: Weather,
+    github: "https://github.com/krtt1/Weather-App",
   },
 ];
 
