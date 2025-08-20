@@ -17,7 +17,7 @@ const Hero = () => {
             <span className='text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-blue-500'>Kittitad Srimoon</span>
             , Web Application Developer
         </h1>
-        <p className='mt-4 text-lg text-gray-300'>Learning web development with a focus on front-end and back-end technologies like HTML, CSS, JavaScript, and Node.js.
+        <p className='mt-4 text-lg text-gray-300'>Learning web development with a focus on front-end like React, Next, JavaScript, and Node.js.
         </p>
         <div className='mt-8 space-x-4'>
             <button
