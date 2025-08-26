@@ -9,7 +9,7 @@ const projects = [
     name: "Dormitory Management System",
     technologies: "Next",
     image: Dormitory,
-    github: "https://github.com/krtt1/next-vanacourt-admin",
+    github: "https://github.com/krtt1/Admin_Vanacourt",
   },
   {
     id: 2,
